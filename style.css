@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #fff; /* hex mais curto */
+  color: #000;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+#grid {
+  display: grid;
+  grid-template-columns: repeat(5, 100px); /* largura fixa mais previsível */
+  gap: 10px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  background-color: hsl(19, 62%, 32%); /* hex curto */
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.cell.active {
+  background-color: #ffffff; /* cor em hex para consistência */
+  transform: scale(1.1);
+}
